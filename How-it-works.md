@@ -15,7 +15,7 @@ creates a `database.yml` file and copies it to `#{deploy_path}/db/database.yml` 
 copies `database.yml` file from the primary `db` server to `#{shared_path}/config/database.yml` on release server(s).
 * `postgresql:add_hstore`<br/>
 creates the hstore extension for your application database. This task only runs
-if `:pg_use_hstore` is set to true (see below).
+if `:pg_use_hstore` is set to true (see [Configuration Options](https://github.com/capistrano-plugins/capistrano-postgresql/wiki/Configuration-options)).
 
 Also, the plugin ensures `config/database.yml` is symlinked from `shared_path`.
 The above tasks are all you need for getting a Rails app to work with PostgreSQL.
