@@ -39,7 +39,10 @@ default prostgres user is `pgsql`.
 Default `postgres`. Set this if the system database don't have the standard name.
 Usually there should be no reason to change this from the default.
 
-* `set :pg_use_hstore`<br/>
+* `set :pg_extensions`<br/>
+Defaults to empty array `[]`. If for example, you want to install "hstore" extension, just add add it to the array with `set :pg_extension, ["hstore"]`.
+
+* `set :pg_use_hstore` (deprecated, use `pg_extensions` option)<br/>
 Default `false`. If true, the `postgresql:add_hstore` task is executed and the hstore extension 
 is added to `:pg_database`.
 
