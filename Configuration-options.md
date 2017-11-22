@@ -4,6 +4,9 @@ This plugin should just work with no configuration whatsoever. However, configur
 
 Here's the list of options and the defaults for each option:
 
+* `set :system_user`<br/>
+Default `root`. Set this option to the user with access to all deployment hosts.
+
 * `set :pg_database`<br/>
 Name of the database for your app. Defaults to `#{application}_#{stage}`,
 example: `myface_production`.
