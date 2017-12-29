@@ -10,6 +10,8 @@ deletes old yml files from all app role servers. Allows you to avoid having to m
 creates a postgresql user. Password for the user is automatically generated and used in the next steps.
 * `postgresql:create_database`<br/>
 creates database for your app.
+* `postgresql:add_extensions`<br/>
+creates all extensions you specify in your config/deploy/{environment}.rb files.
 * `postgresql:generate_database_yml_archetype`<br/>
 creates a `database.yml` file and copies it to `#{deploy_path}/db/database.yml` on the primary `db` server.
 * `postgresql:generate_database_yml`<br/>
