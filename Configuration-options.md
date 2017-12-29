@@ -29,9 +29,11 @@ about it or try to remember it.
 Default `false`. Set this option to `true` if you want to be prompted for the
 password when database user is created. This is safer than setting the password
 via `pg_password`. The downside is you have to choose and remember
-yet another fricking password.<br/>
-`pg_password` option has precedence. If it is set,
-`pg_ask_for_password` is ignored.
+yet another password.<br/>
+
+Versions < `v4.8.0` : `pg_password` takes precedence over `pg_ask_for_password`
+Versions >= `v4.8.0` : `pg_password` is ignored if `pg_ask_for_password` is true.
+
 
 * `set :pg_system_user`<br/>
 Default `postgres`. Set this option to the user that owns the postgres process
@@ -55,11 +57,22 @@ is added to `:pg_database`.
 DB environment. Defaults to the value of `rails_env` option. If `rails_env` is
 not set, it defaults to `stage` option.
 
+* `set :pg_encoding`<br/>
+`encoding` config in `database.yml` template. Defaults to `unicode`.
+
 * `set :pg_pool`<br/>
 Pool config in `database.yml` template. Defaults to `5`.
 
 * `set :pg_host`<br/>
 `hostname` config in `database.yml` template. Defaults to `localhost`.
 
-* `set :pg_encoding`<br/>
-`encoding` config in `database.yml` template. Defaults to `unicode`.
+Versions >= `v4.8.0`
+
+* `set :pg_socket`<br/>
+Defaults to an empty string
+
+* `set :pg_port`<br />
+Defaults to 5432.
+
+* `set :pg_timeout`<br />
+Defaults to 5000 (5 seconds; activerecord default).
