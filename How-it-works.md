@@ -4,7 +4,8 @@ Check here for full capistrano deployment flow
 [http://capistranorb.com/documentation/getting-started/flow/](http://capistranorb.com/documentation/getting-started/flow/).
 
 The following tasks run during the `setup` task:
-
+* `postgresql:remove_app_database_yml_files`<br/>
+deletes old yml files from all app role servers. Allows you to avoid having to manually delete the files on your web/app servers to get a new pool size for example.
 * `postgresql:create_db_user`<br/>
 creates a postgresql user. Password for the user is automatically generated and used in the next steps.
 * `postgresql:create_database`<br/>
