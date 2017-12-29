@@ -32,6 +32,7 @@ via `pg_password`. The downside is you have to choose and remember
 yet another password.<br/>
 
 Versions < `v4.8.0` : `pg_password` takes precedence over `pg_ask_for_password`
+
 Versions >= `v4.8.0` : `pg_password` is ignored if `pg_ask_for_password` is true.
 
 
