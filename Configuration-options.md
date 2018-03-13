@@ -33,7 +33,7 @@ Versions < `v4.8.0` : `pg_password` takes precedence over `pg_ask_for_password` 
 * `set :pg_system_user`<br/>
 Default `postgres`. Set this option to the user that owns the postgres process
 on your system. Normally the default is fine, but for instance on FreeBSD the
-default prostgres user is `pgsql`.
+default postgres user is `pgsql`.
 
 * `set :pg_system_db`<br/>
 Default `postgres`. Set this if the system database don't have the standard name.
