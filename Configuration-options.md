@@ -8,7 +8,7 @@ Here's the list of options and the defaults for each option:
 Name of the database for your app. Defaults to `#{application}_#{stage}`,
 example: `myface_production`.
 
-* `set :pg_user`<br/>
+* `set :pg_username`<br/>
 Name of the database user. Defaults to whatever is set for `pg_database`
 option.
 
