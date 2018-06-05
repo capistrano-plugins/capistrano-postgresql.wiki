@@ -36,7 +36,7 @@ on your system. Normally the default is fine, but for instance on FreeBSD the
 default postgres user is `pgsql`.
 
 * `set :pg_system_db`<br/>
-Default `postgres`. Set this if the system database don't have the standard name.
+Default `postgres`. Set this if the system database doesn't have the standard name.
 Usually there should be no reason to change this from the default.
 
 * `set :pg_extensions`<br/>
